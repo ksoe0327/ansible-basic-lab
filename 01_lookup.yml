@@ -1,0 +1,10 @@
+---
+- name: Lookup Playbook
+  hosts: copenhagen
+  gather_facts: true
+
+  tasks:
+    - name: Lookup pet
+      ansible.builtin.debug:
+        var: lookup('community.general.random_pet', words=3)
+

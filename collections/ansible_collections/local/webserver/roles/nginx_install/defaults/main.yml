@@ -1,0 +1,9 @@
+---
+# defaults file for nginx_install
+nginx_install_package: nginx
+nginx_install_service: nginx
+nginx_install_port: 80
+nginx_install_user: nginx
+nginx_install_worker_processes: auto
+nginx_install_error_log: /var/log/nginx/error.log
+nginx_install_access_log: /var/log/nginx/access.log
